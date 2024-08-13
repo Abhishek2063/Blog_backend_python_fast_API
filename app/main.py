@@ -9,6 +9,11 @@ from routes.category_routes import router as category_router
 from routes.post_routes import router as post_router
 from routes.comment_routes import router as comment_router
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 
 
 from fastapi.responses import JSONResponse
